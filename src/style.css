@@ -1,3 +1,64 @@
-/* @import url("./42/themes/default/index.css"); */
-/* @import url("./42/themes/blueprint/index.css"); */
+
 @import url("./42/themes/windows9x/index.css");
+
+/* =====================================
+   WINDOWS 999 - RETRO VIOLET EDITION
+   ===================================== */
+
+:root {
+  /* Barre de titre active */
+  --ActiveTitle: rgb(75 35 125);
+  --GradientActiveTitle: rgb(165 125 215);
+  --TitleText: rgb(255 255 255);
+
+  /* Barre de titre inactive */
+  --InactiveTitle: rgb(105 95 120);
+  --GradientInactiveTitle: rgb(180 170 195);
+
+  /* Fond des fenêtres */
+  --ButtonFace: rgb(218 210 230);
+  --ButtonLight: rgb(232 225 242);
+  --ButtonHilight: rgb(255 255 255);
+  --ButtonShadow: rgb(125 110 145);
+  --ButtonDkShadow: rgb(65 50 85);
+
+  /* Couleurs générales */
+  --Background: rgb(65 35 100);
+  --AppWorkspace: rgb(100 80 125);
+  --Window: rgb(250 247 255);
+  --WindowText: rgb(35 20 50);
+
+  /* Sélection */
+  --MenuHilight: rgb(125 75 180);
+  --Hilight: rgb(105 55 160);
+  --Hilight-fix: rgb(105 55 160 / 99%);
+  --HilightText: rgb(255 255 255);
+
+  /* Menus et bordures */
+  --Menu: rgb(218 210 230);
+  --MenuBar: rgb(235 228 242);
+  --ActiveBorder: rgb(165 125 215);
+  --InactiveBorder: rgb(155 145 170);
+
+  /* Liens */
+  --HotTrackingColor: rgb(125 65 190);
+}
+
+/* Fond du bureau */
+html,
+body {
+  min-height: 100%;
+  background-color: var(--Background);
+}
+
+/* Zone de travail */
+#desktop {
+  background-color: var(--Background);
+  color: white;
+}
+
+/* Barre des tâches */
+#taskbar {
+  background-color: var(--ButtonFace);
+  color: var(--WindowText);
+}
