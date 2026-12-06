@@ -1,1 +1,10 @@
 
+{
+  "$schema": "https://developers.cloudflare.com/workers/wrangler/config-schema.json",
+  "name": "windows-999",
+  "compatibility_date": "2026-12-06",
+  "assets": {
+    "directory": "./src"
+  }
+}
+
