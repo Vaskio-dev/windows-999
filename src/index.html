@@ -1,46 +1,18 @@
-<!doctype html>
-<meta charset="utf-8" />
-<title>42</title>
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<link rel="stylesheet" href="/style.css" id="theme" />
-<script type="module" src="/42/ui/head.js"></script>
 
-<script type="module">
-  import ui from "./42/ui.js"
-  import fileIndex from "./42/core/fileIndex.js"
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Windows 999</title>
 
-  const demos = [{ tag: "li > a", content: "desktop", href: "/desktop/" }]
-  const CLEAN_REG = /^\/demos\/ui\/|(\.plugin)?\.demo\.html$/g
+  <meta http-equiv="refresh" content="0;url=/desktop/">
 
-  for (const href of fileIndex.glob("**/*.demo.html")) {
-    demos.push({ tag: "li > a", content: href.replaceAll(CLEAN_REG, ""), href })
-  }
-
-  ui({
-    tag: "body.pa-xxl",
-    content: [
-      {
-        tag: "a.unstyled",
-        href: "/",
-        content: {
-          tag: "pre.ma-0.d-inline-block",
-          content: `\
-╷ ┌───┐
-└─┤ ┌─┘
-  └─┴─╴
- sys42\n\n`,
-        },
-      },
-      "\n\n",
-      {
-        tag: "a.button",
-        content: "Run automated tests (will clear site data)",
-        href: "/tests.html",
-      },
-      "\n\n",
-      "\n\n",
-      { tag: "strong", content: "Demos / Manual tests" },
-      { tag: "ul", content: demos },
-    ],
-  })
-</script>
+  <script>
+    window.location.replace("/desktop/");
+  </script>
+</head>
+<body>
+  <p>Chargement de Windows 999...</p>
+</body>
+</html>
