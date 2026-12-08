@@ -1,3 +1,24 @@
 
 /* Thème rétro original de sys42 */
 @import url("./42/themes/windows9x/index.css");
+
+/* Fond turquoise Windows 93 */
+html,
+body,
+#desktop {
+  background-color: #008080 !important;
+}
+
+/* Le bureau occupe toute la zone disponible */
+html,
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+#desktop {
+  min-height: 0;
+  flex: 1;
+  color: white;
+}
