@@ -33,7 +33,7 @@ os.desktop = await ui({
       content: [
         {
           tag: "ui-folder.box-fit.scroll-auto",
-          path: "/tests/fixtures/formats/",
+          path: "/demos/",
           transferable: {
             accept: { kind: ["42_TR_ICON", "42_TR_APP_TAB"] },
             import({ kind }) {
@@ -65,7 +65,3 @@ os.desktop = await ui({
     },
   ],
 })
-
-// Applications disponibles dans sys42
-// os.apps.launch("TextEdit")
-// os.apps.launch("Hydra")
