@@ -1,21 +1,15 @@
-MIT License
+## ⚖️ Licence et crédits
 
-Copyright (c) Windows93 <contact@windows93.net> (https://windows93.net)
+Windows 999 est basé sur le framework open source **sys42**, développé dans l'écosystème Windows 93.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Le code source de sys42 est distribué sous licence MIT.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+**Copyright du code original :**
+Windows93 <contact@windows93.net>  
+https://windows93.net
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+La licence MIT autorise notamment l'utilisation, la modification et la redistribution du logiciel, sous réserve de conserver les mentions de copyright et le texte de licence.
+
+Windows 999 est un projet indépendant et non officiel. Il n'est ni développé ni approuvé par l'équipe Windows 93.
+
+Les contributions originales de Windows 999 peuvent avoir leurs propres mentions de copyright. Les licences des autres ressources et composants utilisés doivent également être respectées.
