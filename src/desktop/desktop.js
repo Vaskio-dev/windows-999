@@ -33,7 +33,7 @@ os.desktop = await ui({
       content: [
         {
           tag: "ui-folder.box-fit.scroll-auto",
-          path: "/demos/",
+          path: "/desktop/shortcuts/",
           transferable: {
             accept: { kind: ["42_TR_ICON", "42_TR_APP_TAB"] },
             import({ kind }) {
