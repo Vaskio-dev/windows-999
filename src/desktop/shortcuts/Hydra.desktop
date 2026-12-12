@@ -1,6 +1,5 @@
-
 [Desktop Entry]
 Name=Hydra
 Type=Application
-Icon=computer
+Icon=hydra
 Exec=app Hydra
